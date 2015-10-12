@@ -1,29 +1,34 @@
 # MATLAB(MATrix LABoratory) 
 
-Matlab is a programming language for technical computing from The MathWorks, used for a wide variety of scientific and engineering calculations, especially for automatic control and signal processing. MATLAB runs on Windows, Mac and a variety of Unix-based systems. 
+Matlab is a programming environment for technical computing developed and supported by The MathWorks. It is used for a wide variety of scientific and engineering disciplines, especially for analysis of automation, controls and signal processing. MATLAB is cross-platform -- runs on Windows, Mac and a variety of Unix-based systems. 
 
 ## Installation
 
-TAMU provides free access to MATLAB software with Academic License which gives access to most of the Toolboxes like Signal Processing, Image Processing, Parallel Computing, Control Systems, etc. 
+TAMU provides free access to MATLAB software with Academic License which gives access to most of the toolboxes like Signal Processing, Image Processing, Parallel Computing, Control Systems, etc. 
 
-**Purchase(free) and download here** -> [TAMU software center](https://software.tamu.edu/)
+**Purchase (free) and download here** -> [TAMU software center](https://software.tamu.edu/)
 
-The installation instructions are contained in the confirmation email(usually takes about two hours) that the software center sends after purchasing the software.
+The installation instructions are contained in the confirmation email that the software center sends you after purchasing the software. It usually takes about two hours to arrive.
 
-## Basics of Matlab
+## Basics of MATLAB
 
-### Windows
+### 1. Windows in MATLAB Environment
 
-Following are some of the windows that one needs to be familiar with before operating on Matlab
+Following are some of the windows that one needs to be familiar with while using MATLAB:
 
-* Command window - Enter commands at the command line, indicated by the prompt (>>).
-* Editor window - Write your own script or function
-* Workspace - Access variables
-* Current Folder -  Access your files
+* Command Window - Enter commands at the command line, indicated by the prompt (>>).
+* Editor Window - Write your own script or function.
+* Workspace - Access variables.
+* Command History - Lists all the previous commands you executed in the command window.
+* Current Folder -  Access your files.
 
-### Matlab as a calculator
+You can play around with placing these windows they way you like by using the Layout option in the Environment section of the HOME toolbar in MATLAB.
 
-Matlab can be used as a expression evaluator. We can type any valid expression that we need to evaluate in the command window and Matlab evaluates them.
+### 2. MATLAB as a Calculator
+
+MATLAB can be used as an expression evaluator. We can type any valid expression that we need to evaluate in the command window and MATLAB evaluates them. All variables that you declare are recorded in the Workspace window.
+
+Note: If you end your expression with a semi-colon, then MATLAB suppresses the output; if you don't then MATLAB evaluates the expression and stores it in a default variable named 'ans'. In the following examples, we will ignore the semi-colon so that the expressions print outputs when executed in MATLAB.
 
 Examples:
 
@@ -49,7 +54,13 @@ We can also assign a variable to each expression.
     b =
          1
 
-We can use the  `who` command to know the list of active variables. We can also see the list in the workspace window.
+Note: By default, arguments for trignometric functions are assumed to be in radians. If you work in degrees, be careful to use the corresponding variant of the function. For example,
+
+    >> b=sind(90)
+    b =
+         1
+
+You can use the `who` command to know the list of active variables. These can also be seen in the workspace window anytime.
 
     >> who
 
@@ -65,6 +76,120 @@ Type the variable name of an existing variable in command window to get its curr
     a =
         1.5708
 
-### Matrix algebra
+### 3. Matrix algebra
+
+A 1-D row vector can be defined as,
+
+    >> v = [1 3 2.4 -6 0.9876];
+
+A column vector just needs a transpose at the end or a semi-colon between every pair of values in the vector:
+
+    >> vt = [1 3 2.4 -6 0.9876]';
+
+    >> vt = [1; 3; 2.4; -6; 0.9876];
+
+The magnitude of the vector 'v' can be calculated as
+
+    >> vmag = v * v'
+    vmag =
+           52.7354
+
+Notice that v' is basically what we declared previously as vt; the transpose of the vector 'v'. In general, the inner product of any two row vectors, say v1 and v2, can be done as `mag = v1 * v2'`.
+
+MATLAB has another operation represented as ".*". This performs point-wise multiplication of two equal size identically oriented vectors, i.e. row or column vectors. For example,
+
+    >> v1 = 1:5;  
+    >> v2 = 2*v1;
+    >> v3 = v1.*v2
+    v3 =
+         2     8    18    32    50
+
+Point-wise division can be done using the operation "./".
+
+The 'ones' and 'zeros' functions can be used to generate a vector of ones and zeros. For example,
+
+    >> v4 = [ones(1,3) zeros(1,4) ones(1,7)];
 
 
+
+### 4. Writing Scripts and Functions (*.m files)
+
+Some quick notes before we dig deeper:
+
+4.1. Comment your code sufficiently so that it can be understood quickly when one (even you) peruses through the comments. "%" is the delimiter for comments in MATLAB; anything that follows "%" will be shown green and is a comment. Alternatively, you can comment one line or multiple lines by selecting them and using the keyboard shortcut "Ctrl+R". 
+
+4.2. Always indent your code well for better readability. To save time, you can select all text at once using "Ctrl+A" and use MATLAB's smart indent feature using "Ctrl+I". This automatically indents your code well for better readability. DO this frequently when you write long programs.
+
+4.3. You can run a script instantly from the editor window by using the shortcut "F5".
+
+4.4. It is also possible to set breakpoints in your script to facilitate debugging. To set a breakpoint, click on the "-" at the beginning of that line of the code. This should bring a red dot to indicate the breakpoint is enabled.
+
+4.5. Use "clc" in our script to clear the screen anytime you want.
+
+4.6. Use "clear all" to trash all variables currently in the workspace. Instead you can clear just one variable using "clear <variablename>".
+
+4.7. Use "close all" to close all open figure windows.
+
+4.8. MATLAB help can be opened anytime using the shortcut "F1". For quick help on functions, use "Shift+F1".
+
+*Scripts in MATLAB*
+
+A new script can be opened by clicking the New Script option in the HOME toolbar or using the shortcut "Ctrl+N". Then, you can write a bunch of code to execute whatever commands you need to, sequentially. Then, save the script and run it to see the output in the command window. Again, remember that you need to ignore semi-colon whenever you want MATLAB to print the output of an expression. If you just need to display a variable, say 'v1', you could write `disp(v1)`. Additionally, if you want to format the display, check out the function "fprintf".
+
+*Name your variables sensibly! Do not obfuscate your code yourself; it will only become harder for you to debug or, later, even understand the code. Add readability above this by sufficiently commenting your code.*
+
+"For" loops can be written as below:
+
+    clc       % Clear the screen
+    close all % Close all open figure windows
+    clear all % Clear all variables currently in the workspace
+    mat1 = magic(5);
+    mat2 = zeros(5,5);  % can be written as zeros(5) since we need only a square matrix
+    sum = 0;
+    for i = 1:1:5   % same as 1:5, i.e. increment is by default 1
+        for j = [1 2 3 4]
+            sum = sum + mat1(i,j) * mat1(i,j+1);
+            mat2(i,j) = mat1(i,j) + 1;
+        end
+    end
+    fprintf('\nThe sum is equal to %d. mat2 is given by\n',sum);
+    disp(mat2);
+
+Output:
+
+    The sum is equal to 3360.  mat2 is given by
+    18    25     2     9     0
+    24     6     8    15     0
+     5     7    14    21     0
+    11    13    20    22     0
+    12    19    26     3     0
+
+You can copy and paste this code completely in a new script and execute it using the shortcut "F5". There are several things to note from this code:
+
+1. "mat1" is a 5x5 matrix which is a magic square.
+2. "sum" is a variable initialized to zero. MATLAB takes the default type of all variables as double. So, you need not worry out classifying every variable by a data type like you do in C/C++/Java etc.
+3. The semi-colons suppress the outputs from being printed on the command window after execution.
+4. "mat2" is also a 5x5 matrix initialized to all zeros.
+5. "for" loops do not have any parentheses. Each "for" should have a corresponding "end". The loop variable is not classified by a data type and can be assigned a range in at least two ways: <start_value>:<increment>:<end_value>, which is equivalent to <start_value>:<end_value> if your desired increment is 1, or a vector of values that the variable needs to take. The latter is useful if there is no pattern in the values that you need the loop variable to take.
+6. You can access values in a matrix as shown in the code. MATLAB uses BODMAS rule to evaluate any expression. Using appropriate parentheses can let you avoid silly mistakes.
+7. You can perform any arithmetic on matrix elements and assign that to another matrix as shown.
+8. "fprintf" can be used to format what you print in the command window. Use "disp" to display any vector or matrix.
+
+Just like we did with vectors, matrix operations can be done using "+", "-", "*" (matrix multiplication), ".*" (point-wise matrix multiplication), "./" (point-wise matrix division). Use `inv(<mat_name>)` to get the inverse of an invertible matrix.
+
+*Functions in MATLAB*
+
+You can open a new script using "Ctrl+N" and follow the following format for writing a function. This is an example of a recursive function to compute factorial of a natural number:
+
+    function [fact] = myfactorial(n)
+    % Compute the factorial of the natural number 'n'
+
+    if (n < 1)
+       fact = 1;    % to handle accidental non-natural number 'n'
+    elseif (n == 1)
+       fact = n;
+    else
+       fact = n * myfactorial(n-1);
+    end
+
+In a separate script or in the command window, you can call this function using `result = myfactorial(5)` to compute and store 5!.
