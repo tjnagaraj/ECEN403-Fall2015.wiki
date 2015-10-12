@@ -4,7 +4,7 @@ Matlab is a programming language for technical computing from The MathWorks, use
 
 ## Installation
 
-TAMU provides free access to MATLAB software with Academic License which gives access to most of the Toolboxes like Signal Processing, Image Processing, Parallel computing, Control Systems, etc. 
+TAMU provides free access to MATLAB software with Academic License which gives access to most of the Toolboxes like Signal Processing, Image Processing, Parallel Computing, Control Systems, etc. 
 
 **Purchase(free) and download here** -> [TAMU software center](https://software.tamu.edu/)
 
