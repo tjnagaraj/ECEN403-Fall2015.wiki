@@ -225,4 +225,4 @@ You can open a new script using **Ctrl+N** and follow the following format for w
 
 In a separate script or in the command window, you can call this function using `result = myfactorial(5)` to compute and store 5!. For calculating factorial, MATLAB has an in-built function called *factorial*.
 
-**Before you name your function, open MATLAB help and check if there exists any in-built function in MATLAB with the same name. If so, AVOID using the same name as you can run into unnecessary conflicts.**
+**Before you name your function, open MATLAB help and check if there exists any in-built function in MATLAB with the same name. If so, AVOID using the same name as you might run into unnecessary conflicts.**
