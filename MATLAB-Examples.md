@@ -12,7 +12,7 @@ This page gives a few example programs to get in terms with MATLAB. The correspo
     Ts = 1/Fs;
     t = 0:Ts:(1-Ts);
 
-    x = 1 + sin(2*pi*fm*t);   % Sine wave of freq. fm offset to avoid -ve values
+    x = 1 + sin(2*pi*fm*t);   % Sine wave of freq. fm, offset to avoid -ve values
 
     figure;
     subplot(2,1,1),plot(t,x);
