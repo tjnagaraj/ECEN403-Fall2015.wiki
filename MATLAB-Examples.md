@@ -59,8 +59,9 @@ This page gives a few example programs to get in terms with MATLAB. The correspo
     title('Sinusoid with fm = 100 Hz','FontSize',16);
 
     % Compute Fourier Transform
-    y = fft(x);
+    
     N = length(x);
+    y = fft(x,N);
     freq = (1:N)*Fs/N - 1;  % Calculate frequency axis; resolution in frequency is Fs/N
 
     % Plot absolute values of spectrum from -Fs/2 to Fs/2
