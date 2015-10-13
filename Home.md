@@ -2,7 +2,9 @@
 
 ## Tutorials:
 
-1) [Matlab](https://github.com/tjnagaraj/ECEN403-Fall2015/wiki/Matlab-Tutorial)
+1) [MATLAB Tutorial](https://github.com/tjnagaraj/ECEN403-Fall2015/wiki/Matlab-Tutorial)
 
-2) [Simulink](https://github.com/tjnagaraj/ECEN403-Fall2015/wiki/Simulink-Tutorial)
+2) [MATLAB Examples](https://github.com/tjnagaraj/ECEN403-Fall2015/wiki/MATLAB-Examples)
+
+3) [Simulink Tutorial](https://github.com/tjnagaraj/ECEN403-Fall2015/wiki/Simulink-Tutorial)
 
