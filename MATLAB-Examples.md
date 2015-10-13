@@ -1,3 +1,5 @@
+This page gives a few example programs to get in terms with MATLAB. The corresponding MATLAB files can be accessed [here](https://github.com/tjnagaraj/ECEN403-Fall2015/tree/master/MATLAB%20Examples).
+
 ## Analog-to-Digital Conversion
 
     clc
