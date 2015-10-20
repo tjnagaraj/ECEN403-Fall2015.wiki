@@ -6,5 +6,5 @@
 
 2) [MATLAB Examples](https://github.com/tjnagaraj/ECEN403-Fall2015/wiki/MATLAB-Examples)
 
-3) [Simulink Resources](https://github.com/tjnagaraj/ECEN403-Fall2015/wiki/Simulink-Tutorial)
+3) [Simulink Resources](https://github.com/tjnagaraj/ECEN403-Fall2015/wiki/Simulink-Resources)
 
