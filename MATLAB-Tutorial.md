@@ -20,7 +20,7 @@ The installation instructions are contained in the confirmation email that the s
 
 Following are some of the windows that one needs to be familiar with while using MATLAB:
 
-* _Command Window _- Enter commands at the command line, indicated by the prompt (>>).
+* _Command Window_ - Enter commands at the command line, indicated by the prompt (>>).
 * _Editor Window_ - Write your own script or function.
 * _Workspace_ - Access variables.
 * _Command History_ - Lists all the previous commands you executed in the command window.
